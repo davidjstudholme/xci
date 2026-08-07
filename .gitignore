@@ -21,6 +21,11 @@ DeepVirFinder
 datasets
 */ncbi_dataset
 
+*/dipper2
+dipper2/*
+dipper2
+*neighbour_m4.txt
+
 *.pileup
 *.mpileup
 

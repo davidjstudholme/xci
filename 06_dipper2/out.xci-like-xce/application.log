@@ -1,0 +1,411 @@
+2026-08-06 15:27:20,271 - INFO - FUR_module_optimized.py - The parameters are:
+ for the FUR parameter  
+ for the outfile prefix: 06-08-2026_15h27min20s_
+2026-08-06 15:27:20,272 - INFO - FUR_module_optimized.py - Making FUR DB.
+2026-08-06 15:28:51,941 - INFO - FUR_module_optimized.py - Running FUR.
+2026-08-06 15:28:55,896 - INFO - FUR_module_optimized.py - The directory /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.db has been deleted.
+2026-08-06 15:28:55,896 - INFO - FUR_module_optimized.py - FUR_module.py ran to completion: exit status 0
+2026-08-06 15:28:56,094 - INFO - Primer3_module_optimized.py - Starting the Primer3 module...
+2026-08-06 15:28:56,094 - INFO - Primer3_module_optimized.py - Convert the FUR output to Primer3 compatible output using fur2primer3 functions...
+2026-08-06 15:28:56,095 - INFO - Primer3_module_optimized.py - Running primer3_core.
+2026-08-06 15:28:56,386 - INFO - Primer3_module_optimized.py - The top 4 lowest primer penalties are:
+2026-08-06 15:28:56,386 - INFO - Primer3_module_optimized.py - PRIMER_PAIR_0_PENALTY	0.056918
+2026-08-06 15:28:56,386 - INFO - Primer3_module_optimized.py - PRIMER_PAIR_0_PENALTY	0.059673
+2026-08-06 15:28:56,387 - INFO - Primer3_module_optimized.py - PRIMER_PAIR_0_PENALTY	0.061648
+2026-08-06 15:28:56,387 - INFO - Primer3_module_optimized.py - PRIMER_PAIR_0_PENALTY	0.062786
+2026-08-06 15:28:56,387 - INFO - Primer3_module_optimized.py - Retrieving primers and targets for the lowest penalties...
+2026-08-06 15:28:56,389 - INFO - Primer3_module_optimized.py - The resulting targets and primers are:
+2026-08-06 15:28:56,389 - INFO - Primer3_module_optimized.py - Target_168: SEQUENCE_TEMPLATE=GCGTCAAGGATGCTCTGATACCAGAGGTGCGCCTGACCTGCGCGGGCAGGACATCCACCGGTAGCAGCAAGTGATCAATGACCTCAAACGCCAACACCAACTCTTCAACCCTGTGCAGCGCAACCTCATGGCGGCACTGTTGACTGGGGGTGGAGTGGGGAAGGCTATACAGGATTAAAACGCAAAAAAGCCGCCTTGCGGCGGCTTTTTGCTTACAATTTTTTTCTGCAGCAGGGCACTTAAGCCGTCGCGGGGTTCCGGTGCTGCTCCAGCCTTCCCCGCCATTGGGTTGCATTATACCCATCACGGTAGGCATGTCAAAGAGGTGGAAGAGTCTGTTCAGGATAGAGCACTAAGCCAGTTGGGCCGCTTCCTTCTCTATATCCAGGCCTAGCTCACCTGCCCACTTTGCGGCCAGCCGCCTGAAGCGTTCAAGACCCATCAATCTGGCCTCCAGTTCGGCGGTGTACAGCTGTGTCGCAGCGAGTTCAGCAGGAAAGGGGGCCAAGTCCGCGCACCTCTTTTGTAGGGTCGCTACGTCCTCTTTCAGATCCGCATAGTCAGTTACGCCAATGGAATGCAGTAGTGCTGTCCTCAATCGCTGGCCATCAGCTTTCCCGAGCATCGCTGGATAAGAAACGTTGCGTCCTTGGCGGCGGTTTCCGCCTACAAAGTAAAAGGCCTCAGGTGGTAAAACGCGACGGATGGAAACTGTCTCAATCATGTTGCAAATGGCGTAGCTGTCCTTGCCACTCGTTCCATAACGAGCAAGATTCGAAAGGGTAGCCGAGTCGATTTGGAATGAGGTTTTATCAGAAGTGCTTGGCGGTTCTGAGGTGATAGGAACGACCTGAATCGTAGGGCCGCGGACTTTCACCACGATACAAAGGCGACGCTTGTGCATCTCTCCCTTCTGGATTGTGTCGCTATAACGCTTATTCGTCTTTAGGGAGCCATCCTCTCTACCAATGGACTGCACAAACCCGTAATCGACCTCTACCAAGCTCCCTTGGTAGAGGAGCTTCGCAACGCTGGTTCTAGACTTACGGACAGTCTGGTTTAAATACTCGACGGGACTTGCGACATATGGCTCTTTGAGGACAACCTCAAAACTTGTGGGAGTTCCAGGAGCCGCAGGCACAACGCCGACCCGCGCAACAAACCAGTTGTAGGTAGTGCTGCTTGAAAACTTTTTGTTGCAGAAAACCTTGAATCCTGGTGCAAAGCCAGGCAGAAGCGTCTCGGTCACGCCGTCCAGCGTCTCCGACCCCAATAAATTTAGAGTGGTCGACCCGACAGAGTCAGACACTTCTTCGAAATACCGCACAATCAAAACAGTCATAGAAGCTGCTCAGACAACGAGATAGTGGTGGCCAAATCAATAGGATGTGAGGTGGGTGCTGACCCTATTCCCGGCTACATCCCCCTTGGGCTTTCAGGGCTCAAGTCTAACGCCATCTACCTCTTCGACATCAAATTCAGGTTTGCTATATGCCCGTCAACTTCAATACCCAAAAGTGCGCCGCGCCTGGCAGACGCACCATTCGGTCGCGCAACGCAGCGCCAATGACCCATGGCGAGGCCTCGCAGGTATGCCCGATTAATGCGATGAAGAACAAGAGCGGAGCAACTA
+2026-08-06 15:28:56,389 - INFO - Primer3_module_optimized.py - Primer_168: ['PRIMER_LEFT_0_SEQUENCE=CGATACAAAGGCGACGCTTG', 'PRIMER_RIGHT_0_SEQUENCE=TGTAGCCGGGAATAGGGTCA', 'PRIMER_INTERNAL_0_SEQUENCE=NA']
+2026-08-06 15:28:56,390 - INFO - Primer3_module_optimized.py - Data_primer_168: ['PRIMER_LEFT_0=879,20', 'PRIMER_RIGHT_0=1420,20', 'PRIMER_LEFT_0_TM=59.975', 'PRIMER_RIGHT_0_TM=60.032', 'PRIMER_LEFT_0_GC_PERCENT=55.000', 'PRIMER_RIGHT_0_GC_PERCENT=55.000', 'PRIMER_LEFT_0_SELF_ANY_TH=20.77', 'PRIMER_RIGHT_0_SELF_ANY_TH=2.18', 'PRIMER_LEFT_0_SELF_END_TH=18.78', 'PRIMER_RIGHT_0_SELF_END_TH=0.00', 'PRIMER_LEFT_0_HAIRPIN_TH=35.10', 'PRIMER_RIGHT_0_HAIRPIN_TH=40.37', 'PRIMER_LEFT_0_END_STABILITY=4.0100', 'PRIMER_RIGHT_0_END_STABILITY=4.0200', 'PRIMER_PAIR_0_COMPL_ANY_TH=0.00', 'PRIMER_PAIR_0_COMPL_END_TH=0.00', 'PRIMER_PAIR_0_PRODUCT_SIZE=542']
+2026-08-06 15:28:56,390 - INFO - Primer3_module_optimized.py - Target_589: SEQUENCE_TEMPLATE=TGCTATCGCTACATTGAACTCAACCCGGTACCTGACCNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNTCCGTTATTGCAGAGAGATAGTAGTGCGGAGAAAAAAAAGAGGGCCATGCATCTTAGTCAGCAGCATGGCCGGGAGCCAAGAAGCCTATCGATCGCCTAACGGTTCATTCTCAAGAAACCGCAGCCGGCGTACGAATTTCGAACTTCATTGCTGCATGCATTTCCTTAGCCAAGATATCCGTTACAGCCTTACTTCTCGCGCCATCCTCTCTTGACATACTTAGACTCATGATAGCGGCCTCAATACTGTTTGACGCTGCATCAATGATGCTCAAGAGAGACTTCGTATCGTCAAGCGCAACCTCAATATCGTTTAGCATCACCCTCCCATTATCTGAGAACACCTTTGAATAATATATATACAACATGAAAACAAGGTGATACTTAAATCCTTTATACTTACTCTTCAGCGACCTACGCCTTAGAAGGGCCTCCACCCTATTAAGGATTAGCGCGGAAATGTAATACCGCTCAGGAGAATCCCCGATAACAAACATCTTTTCCCGATTACTATTAAGTATCTCGCCAAAATAGCGGTGAGTGCTTTGAGGCTGCGCCAAGTGAGCGGAAACGAAAGCCTTGATTTGCGCCGAAAGGGTGATTACTTGGCTATGCGTGACATTGGGAACATTGTCATACTGTTTCGAGCGACGTTCGTAGTATATAGGCAATCTGTTTCCAGCAGCTCTCGCCTTGTAGTAATCCTCAAGATCCTTATGAAACGCAGAAAGGGATTCGAACGCCTCTATTTTTACTTCCGTCTGTCGATTGGTCGCCTTGATTACGTTAGCTGCAATTTCAGCATCAGTTGTCTCAATGATCTTTACGACAATGTGAGTTTCGCCACCTATCAGGGCTCTATTAGCATAAAGAACATGGCTGGACTGACACCCGTTGACCACCTGATAGTCCGAAAGTTTCACCTTGTCGCTAATTCGCTCGATCTTTTTCGCTATGATTGTTATTCCGTTATTATATATAGCGAGCGCCGCCTGCCCTTGACCAGATTGCAGGGTACTTCGAATCTCTCGATTTACGGGATTGTCGCCTTGAAAGTCTCTTACATTGTCATAGAACAAGTTTCTTTGAAGCTCTCCATCCTCATCTGTGATAAGTTTCAGATATTCGGAGGCGGCAAGGCTCCCAATGAAAGACTGCCTTACACCGTCGATCTCTGGGAGTGAAACTAGTGCCGGAAAATCCACTTCCTTAAGAGAGCGACCTCTGATCTCCCGGTACATCTGCTTAAGTCGATCCGCGTCGATGCACTGAAATTCCACCGAAGAGAACAGTCCCCGCCTCTTTATCTCTTCAATATCCGCCTTTATCAGGCCTAATATGTGGTCTGGCTCCTCCCACTTCCCTGTCGTTACGAAAAACAGATTAAGGCCAGGCACCTTGTCCAGAGATATGCTGTTTTTGTAAATTACATCTTTTATCGATCGAAGTCGCTTAATATCTTCATTTTCTGGTATCTTCGAAGTGCCAGAGAAAAAATTTTTAATGCCGGCAAGGAAGTTTACGATCTGCGCCCCATTGAATTTCTGCGAAGTCTTTGACTGTATGAAAGAGAAGCCCACCGAGAGTGTTCCATTCCTTGTCAGGAAAAAATCGACCTCCTCAGGGCTTTGAACAATATTGCCATTTACAATTATGGCAGCACCATCGATCGCACAATCTCCCCCACCGCCAACAGAGAGATCTTCCGATCGAAATTCTCGAGGGTACTGTTTTGAAACTATGCAAAAATTGGCAAACCTTTCGAACTGATCAGACTCTTTGTACTCTTCAACACCAATCTGCTCTGAAAAATCCCTCAAGTACCCTTTCAATATTTCATCTTGCATTCCATATCCCCTGATTATTAATCTGCCAGCTTGGCTCCTTGATAGTACCCAGCCTTCCGTCCTCGGTCTAGATGGCAGACGGGTGGCCCCCACCGATGAACCAAGTTCGGAGGCCCTAGCGGTGCACATCAACGTTGGCAGGCACGTTCACCTGGCAAGATCAAGCTCATCCATATAGTGTGGGTAGAGGCACAGCACGACCATTAGCCAATCTACATGAGTTGCCCGTCAGGACCGGCGCATTGAGCCGACGGCCCTCCGTTAGTGCCGATATGAAGTAGTGGAGCTATCACACCCAGCACACCTGACCTCTCTGGAGCAGCCCCTCTTATCTGCCGCATGACACTTGTCGTAGAATCTAGGCTCATGCAACCAATTTTGGATAAGTTATGCGAATTGCTCTTCGGACGAGCGGCGGGCGTGGCGAATATGAAGTTGCCGGCACCCATGATTCTATTCGGGTGCATGATGTCATTAACCACCATATGATCCTCGAGGTAACTCCTGGGGTTCGCCTTCCGACAAATAATTTTGTTCGCCACTCTCAAGGCAAACCTAGAATCCGGCTCAGCGATCCAAGAGCAGACAGCCATGCCTACTTGATTATTACCGCATTATTGCTTTTACCAAAGCCCAAAAGAGAGATCGGCGCCACTCCTTACGGAAAGCTACAGATATACAAGGACAACTTCTCTGTGCTCTCCATACCGTTCGAGGTCGTGGAACTTGGCAATAGTGAATTAGTAATTTCTCCCAAGCAATTGGTTCTCTCTAACTCAAGCCATGACGCAGGTAGACTTGACGTTATAGAGAGAATGCGCATTGTGATGGCTTGCTGGGAAGCTGCGCGGACCAGTACGTCGCATTTGGCAATCGCCCTTAATCGTCATAGAAGCGCCTACCACAAGGGAAATATCGCCGACTTAATTGACTCGGCGGGGGCAATTCGCCTTCTTACACAAGAGCTTGATGATCCGCTGCGCCACGTAGTAAGAACACTCGGACTTAGTAATCTAGAAGAGATTATGTGGCTAGGGGTCCATTCGACGGATCTCGAAGAAGCACTCAGCATGGGCGAGGAAACTCTCGAGGAGCTGCGGGAAGCAGCAAGAAACCGCTTGAAGGAATGGCGGAGATCCGCGCTTCGCGGCTCAGCTGGGGCGAAATTCAGCATAGAGGTGAAGAGAGCTTACGACCATACCTGTTTATTTACAGGCATGCGACTTCCCAAGACCCCATTAACGGGTAGCTCGGGGGTCGACGCGGCTCATATTCTTCCCTGGGCGGAGTACGAGCTAAACTCAGTGAGAAATGGGCTGTGTCTCAGTAAACTCTGCCACTGGGCATTTGACTCGGGAATCCTCAGGCTTGAGTCCATTGGTGGCACTTACGCCGTACGTGTAACTGAATCAGCTGAGGACGCCCATGCAAAGGGCCTGATTGATCTAGGTTCGTTTAGATCACTTCAGGGCAGAGTTTCCAGCTCCCTCTTACCTAAATCCAGATCCAATTGGCCAAGCGCAGAATTTCTTAAATTATATAATGATGCATCAAATTTTTGATCTAATTCATGGCAGTCTCTAGATTCCAAATATCTGCGTATTCTACGCGCGAGCCATTCGGCTACTGGCGGTGTCACCGCATTTCCCAGAGCATGATATCGAGCAGAGTCTAAGTCATCGGATGTAAGACTAGTTTCAGCCGGTAGCGTCCAACCTTTAGGAAACGCCATTACCCCTTCACACTCTGACGGTATTAGGCGTCGAATCTCTCCGATTTTCGGATAGCAAACATAATTTCGACTCCAGTCTGTTCCCGTGTGCCGGGCCGAGGTGGCATAGAGACAGTAAGCGAGGGCCTGAATTACCGGGCCTTCTCCGAAAGGATCTCCAATGATCTCCTGAAATGAGGCCGAAGATTCCTTCCCATTCGGTCCGCTCTTCGAATTATTCCCTTTGCGGCATTCGGACTCAAAAAGTATTTCTCCGGGACCTCTCCCGTCTCCACGACACCCAACAATGTAGACCCTTTGCCTTGACTGGGGTACTCCGAAGTATTTGCTGTTAAAAGTACGCCATCCGACAGAATACCCGAGTTCGGCCAACGTTGAGAGCACGAGGCCAAAATCTTTTCCTCCGTGGGAGCTGAGTAAGCCCGCAACGTTTTCGAGAAGAATAACTCGGGGCTTGCCTTCTCCAACCAATCGAGCAAACTCATAAAAAAGTCCGGACTTACTGCCTCGAAGTCCATCTCTTTTACCCATTCGAGCAAGAGAGAGGTCTTGACACGGGAATCCTCCGACCCAAACGTCAGATTTCTTAATACCGTCATTATTAAGCCTTGTAATGTCTGAATGCTGGGGAACCTTGGGCCAGTGTTTTTTCAGGATCGAAAGGCAGAATGGCTCGATCTCACACTGCAAAGATATTTCAAAACCTGCAGCTTCAAAGCCAATATCGAAGCCACCAATACCTGAAAAAAAAGATGCAACAGAGTAAGGAGACTTATCGAGAGAGAAACGGGAGATACCGCTTCCAGCGGGGAATTCGCTTCGTCCTTCTGCGAATCCTTTAATACGCTGAATATCCTCCGTGGTAAAAACTCGCCAATTGTTACGATCTCTTTCGACATCCTTGACTTTTCCGCTAATGAGCCAGCGCTTTAATGTTACGGCTGACACTCCGATTACTTGCGCTGCTTGGTTGAGATTCATTGAACTATGACTCTAAAGTTTGCTAACGAGACAACCCATATCAACCCGTATCATTGCACAAAAATGGTCGGATCTACAGTATGGGTTTTTGAAGAACTCCTCCTAGCACGCGTCCAGACAGTAGCCCCGGGAAGTCTCACAAATTGAGAATAGAAGGACACGAAATGCAGATAACGAGTCCTCGACCGGAACGAGCCGGTGTGGATGGGCACGCGAGTAACTAAGCTGCCCTACAACAGGAGCATCGGACTTAGGACTTGGTTAAATTTGAAGAAGCAGCCCTATATCAGTCAGCATTCGGCAGATCGTCTGTTTACTCTGGCGCCCAGAACCCTTCATACCGCCGAAGCGCATCGCCCCAAAAAGCAGAGGCGCCTTGATGGCGCCTCCGCTGGTGGTACATGCAGACCTTCAATCAAACCCCAACAGGATTCGC
+2026-08-06 15:28:56,391 - INFO - Primer3_module_optimized.py - Primer_589: ['PRIMER_LEFT_0_SEQUENCE=CTCCATACCGTTCGAGGTCG', 'PRIMER_RIGHT_0_SEQUENCE=TTCAAGCGGTTTCTTGCTGC', 'PRIMER_INTERNAL_0_SEQUENCE=NA']
+2026-08-06 15:28:56,391 - INFO - Primer3_module_optimized.py - Data_primer_589: ['PRIMER_LEFT_0=2904,20', 'PRIMER_RIGHT_0=3326,20', 'PRIMER_LEFT_0_TM=59.971', 'PRIMER_RIGHT_0_TM=59.969', 'PRIMER_LEFT_0_GC_PERCENT=60.000', 'PRIMER_RIGHT_0_GC_PERCENT=50.000', 'PRIMER_LEFT_0_SELF_ANY_TH=0.00', 'PRIMER_RIGHT_0_SELF_ANY_TH=0.00', 'PRIMER_LEFT_0_SELF_END_TH=0.00', 'PRIMER_RIGHT_0_SELF_END_TH=0.00', 'PRIMER_LEFT_0_HAIRPIN_TH=44.68', 'PRIMER_RIGHT_0_HAIRPIN_TH=41.46', 'PRIMER_LEFT_0_END_STABILITY=4.7900', 'PRIMER_RIGHT_0_END_STABILITY=5.2500', 'PRIMER_PAIR_0_COMPL_ANY_TH=0.00', 'PRIMER_PAIR_0_COMPL_END_TH=0.00', 'PRIMER_PAIR_0_PRODUCT_SIZE=423']
+2026-08-06 15:28:56,392 - INFO - Primer3_module_optimized.py - Target_1141: SEQUENCE_TEMPLATE=TAGAAACAGTAAGATTTTCTCTTCCGAAACTCCGGTACATTCCTGTCACAGCAGAAAAGGGTGATCATCTGAGCGACGACTAACATCATCAATGGCCTCAGATTCTTCAGCGCCAAGTGTTTCAATAGCAATGCCAAAAAGTAGAAAATTTGGAATCCTCAGCACCGGTACAAACCGGAGCTTTTCATCAAAGTCAGCCTTTAATGCTTCTCTAAGCTCCATGAGAAGGCGACCAAGCACATTCTCGCCCACCAATGTCTGTCCATCCTGCGTGGGGATCGCCCCCCAGTATTCATCCTTCCTCGACTGCTCAACGATAGGCTTTTCCTTCGATGCAAGAAGAAGTCGACCAAATTCCATGTAGTGCTGTGCAAGTTTGACCCTCAAGCACCAACGCATTACGTTGTGGCGCACGGTGTCCCAATCGCTCCGAGTAGCCGCTCTATGAGGTTTGCCTTTCATCTTTGCGGTCATTGGGCTGTGTTGCGCGATGATCTCTCGTTGCACGTCAGGCAGATCGGGGAATCGGCATGCTTGGTAGAGTGCCTCACTGGTAGGAATTCGGAATCCATTAATGCGAAGCGGAAAGCCGCCAGCCATATTTGACAAGCCACCGAAGCTATCCTTTGTCTTGTGGACCACTACGGATTCGGAGCGCAAATACTCTCGAAGCCTGTTGTCGATCTCAGAGGTCATTTAGCTTACCGAATACATTTTCAGCCGATGTATATGTTTTCCTTGGTAAGAGAGGATACCAGCTAAACGGGCCTGTATTGGCATCGGGATCGCCCCACCATAGTGCTAGCGGGCAGTTGTTTGGACAGTTCCTGTAGGTCGCGATGAGCGACCCGAATCCTACTCCGAACATGCTAAAGCCAAGTGGCCGAAGCACGCTTTTGGGATTTGCGATCTTTCCTCTAATCTTGACGCCTGCGATTAAAAACTCTTGCTCAAGCACATGCCTTCCTTCTTCCGAAGAAAAAAACACGGTCTTTCCCCCCGGCTGCCTCAACTGATGAGGGAAGCGCTCTTCGCTGGCCACGTAGGCTTGGATTTCCGGGATGGCCGGGATACTTACAGGCCATAGTACATCTGAAGTATATTTCCGATATGCTTGGTTCTGAATTTCAAGAATCCGCCAAAACTTAATTGTTATCTCTTTCCCTGAGGATGCAATGGCTTTCTTTAGACGCGTACTACTTAAATAATACTGCCCTCCAGTATGAAATGCGATCACAACGATCTGCACTACAGCTTTCTGTGGAGCCTCGTTGGCGATCCATTTCTCAAGATCACTTGAGATTCTGTTTCCAGAGAAGAGTATGTCATCAAGGTAAATGAACTCTCCATTTATCGAACCACATTTTTTTATATCTAAATTGAAAGTTGCCTTGAGTCGCTCTCCAAGCAGCGAGTTCATGTGTTTCTGACTCTGCCCATCTTGTTGGATGCGAAGAAAATTGGATGCGGCCCAGTAGGTGGCGGGATTTTCTCCAACTAAATCCTTGTGAGACAGTAGTCCATCGAAGAAATTGACAACATCGGACTTCTCGACGAAAGAGTGCCTAATTACATGATCGAACTCGCGCAAGAACGGAAGCTGTTGAGTGGGCGAGAATTGGTTTGCCCAACGATCTACATGAGCGGGAGTCGGAGGCGTAATCTCGCCTTCTCTATAGGTGCGAATACTATGAGCAATTGAAGCTATTAATTCGTTTCTCTCAGTCATCCTGTTGTCACCCGGTAGCTTCGCTCAATTAGATTTCCTGATAGCTCTTTATAAAAAGCGTAAAACGTATTCGGA
+2026-08-06 15:28:56,392 - INFO - Primer3_module_optimized.py - Primer_1141: ['PRIMER_LEFT_0_SEQUENCE=AGTTGCCTTGAGTCGCTCTC', 'PRIMER_RIGHT_0_SEQUENCE=GTTCTTGCGCGAGTTCGATC', 'PRIMER_INTERNAL_0_SEQUENCE=NA']
+2026-08-06 15:28:56,392 - INFO - Primer3_module_optimized.py - Data_primer_1141: ['PRIMER_LEFT_0=1384,20', 'PRIMER_RIGHT_0=1594,20', 'PRIMER_LEFT_0_TM=60.038', 'PRIMER_RIGHT_0_TM=59.976', 'PRIMER_LEFT_0_GC_PERCENT=55.000', 'PRIMER_RIGHT_0_GC_PERCENT=55.000', 'PRIMER_LEFT_0_SELF_ANY_TH=8.07', 'PRIMER_RIGHT_0_SELF_ANY_TH=23.78', 'PRIMER_LEFT_0_SELF_END_TH=4.83', 'PRIMER_RIGHT_0_SELF_END_TH=1.01', 'PRIMER_LEFT_0_HAIRPIN_TH=43.03', 'PRIMER_RIGHT_0_HAIRPIN_TH=43.02', 'PRIMER_LEFT_0_END_STABILITY=3.2000', 'PRIMER_RIGHT_0_END_STABILITY=3.6900', 'PRIMER_PAIR_0_COMPL_ANY_TH=0.00', 'PRIMER_PAIR_0_COMPL_END_TH=0.00', 'PRIMER_PAIR_0_PRODUCT_SIZE=211']
+2026-08-06 15:28:56,393 - INFO - Primer3_module_optimized.py - Target_302: SEQUENCE_TEMPLATE=GCTCCAACGTCCCCGCCAGCTCGCCAAGCAGCAGGGGCGGGGTGCGGAGCTCTACCCATGATGGGGAGAGCAACGATGACCGCCAGAGTCATTTTGACGGTGGACCATCCGCCCCATTGACAGATTCACCTCGAGTGCTAGTAAAGGAGACCACAGCATTTTTTCGACCATGAACATCGAACAATTTTGGAACGCTGCCTTTCTCGCCGCACTGACGAGGGAACCGCCCGCGAAGGCTAAAGAAGACGCCGATGAGGCAACGAGGCTATGCATTGCTCAGTGGCAGCACTCGGCATCCATGCCAGATGCGTTCAACAGAGGGCGTTGGCAAGACCAGCCGATTGGGAACGTCCCGGAGCCGGTCTGCGTCGTGTATTACCGTTCCGACTTGAGCCCTAAAAGCGAGGCCTCCGCGCAGGACGAGGCTTCAAACCCTCGATTTTAATTCGAAGGGTTGCCTCAACCTCATCAATAGCTACTTGCATAGCGTCCGCTACGCTTGATGAGGCATACAGCGCCACATCACCTCCGTTGGTAAACACTCTGTAATAGCTACCAACGGGACGAAGCTGCCCGTTTGAGTAAGTTCTCAACTCGACCACCTGAACTCCACTAGCTTGGTCAAAGAAAACCAAACAAGGCACCTCAAACAACTCAGGCTCTTTTGCGAATGATTGGGCTGCCTTCTGGACGCGATCTGCATTATCAACGACGTTGAATCTGAAGGACGCCTCCGCCAGGGCCTCTTCAAGGGATCCGAAGACTTCGCTCGGACCGAACTGTGGAAGAATAAAGTAAATCTCCGCCCCGTCTGCCGCGTCAGGGGAAACGTCTTTAATGGTGAAGATTACTGCTTCCATAGGAGTTGCCATCATTGTCCTTTATTCACGCTGACACACATTATTGCCGCGCCACAGCCTTGCTTGCCTTTGCATCTCCGCGAGCCTTCACAGATGCCTCGCCATTTTTCAATGAGTTCAGCGAT
+2026-08-06 15:28:56,393 - INFO - Primer3_module_optimized.py - Primer_302: ['PRIMER_LEFT_0_SEQUENCE=GGCAACGAGGCTATGCATTG', 'PRIMER_RIGHT_0_SEQUENCE=TTCTTCCACAGTTCGGTCCG', 'PRIMER_INTERNAL_0_SEQUENCE=NA']
+2026-08-06 15:28:56,393 - INFO - Primer3_module_optimized.py - Data_primer_302: ['PRIMER_LEFT_0=255,20', 'PRIMER_RIGHT_0=789,20', 'PRIMER_LEFT_0_TM=59.970', 'PRIMER_RIGHT_0_TM=59.967', 'PRIMER_LEFT_0_GC_PERCENT=55.000', 'PRIMER_RIGHT_0_GC_PERCENT=55.000', 'PRIMER_LEFT_0_SELF_ANY_TH=3.54', 'PRIMER_RIGHT_0_SELF_ANY_TH=4.39', 'PRIMER_LEFT_0_SELF_END_TH=3.55', 'PRIMER_RIGHT_0_SELF_END_TH=4.39', 'PRIMER_LEFT_0_HAIRPIN_TH=41.80', 'PRIMER_RIGHT_0_HAIRPIN_TH=0.00', 'PRIMER_LEFT_0_END_STABILITY=2.8200', 'PRIMER_RIGHT_0_END_STABILITY=4.7900', 'PRIMER_PAIR_0_COMPL_ANY_TH=0.00', 'PRIMER_PAIR_0_COMPL_END_TH=0.00', 'PRIMER_PAIR_0_PRODUCT_SIZE=535']
+2026-08-06 15:28:56,394 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Target_1141.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.TARGETS
+2026-08-06 15:28:56,395 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Target_589.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.TARGETS
+2026-08-06 15:28:56,395 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Target_302.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.TARGETS
+2026-08-06 15:28:56,395 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Target_168.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.TARGETS
+2026-08-06 15:28:56,396 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Primer_168.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS
+2026-08-06 15:28:56,396 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Primer_1141.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS
+2026-08-06 15:28:56,396 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Primer_589.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS
+2026-08-06 15:28:56,396 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Primer_302.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS
+2026-08-06 15:28:56,397 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Data_primer_302.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/primer_data
+2026-08-06 15:28:56,397 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Data_primer_1141.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/primer_data
+2026-08-06 15:28:56,397 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Data_primer_168.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/primer_data
+2026-08-06 15:28:56,398 - INFO - Primer3_module_optimized.py - Moved /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/06-08-2026_15h28min56s_Data_primer_589.txt to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/primer_data
+2026-08-06 15:28:56,398 - INFO - Primer3_module_optimized.py - Primer3_module.py ran to completion: exit status 0
+2026-08-06 15:28:57,194 - INFO - Primer_Testing_module_optimized.py - Testing your primers in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/06-08-2026_15h28min56s_Primer_168.txt:
+
+2026-08-06 15:28:57,194 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:28:59,201 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 20286 characters.
+2026-08-06 15:28:59,202 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:29:15,522 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 20286 characters.
+2026-08-06 15:29:15,523 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:29:31,490 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 20286 characters.
+2026-08-06 15:29:31,491 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:29:47,650 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 20286 characters.
+2026-08-06 15:29:47,651 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:29:56,220 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:29:56,221 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 0 mismatches
+2026-08-06 15:29:56,221 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 0
+2026-08-06 15:29:56,221 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:31:09,971 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:31:09,972 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 1 mismatches
+2026-08-06 15:31:09,972 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 1
+2026-08-06 15:31:09,972 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:32:24,694 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:32:24,694 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 2 mismatches
+2026-08-06 15:32:24,694 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 2
+2026-08-06 15:32:24,695 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:33:38,805 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:33:38,805 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 3 mismatches
+2026-08-06 15:33:38,805 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 3
+2026-08-06 15:33:38,805 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CGATACAAAGGCGACGCTTG (forward) and TGTAGCCGGGAATAGGGTCA (reverse).
+2026-08-06 15:34:57,507 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 375690568 characters.
+2026-08-06 15:34:57,512 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 4 mismatches
+2026-08-06 15:34:58,040 - INFO - Primer_Testing_module_optimized.py - Testing your primers in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/06-08-2026_15h28min56s_Primer_1141.txt:
+
+2026-08-06 15:34:58,040 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:34:59,802 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 8639 characters.
+2026-08-06 15:34:59,802 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:35:16,306 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 8639 characters.
+2026-08-06 15:35:16,306 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:35:32,049 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 8639 characters.
+2026-08-06 15:35:32,049 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:35:48,492 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 8639 characters.
+2026-08-06 15:35:48,493 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:35:57,074 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:35:57,115 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 0 mismatches
+2026-08-06 15:35:57,115 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 0
+2026-08-06 15:35:57,115 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:37:10,379 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:37:10,380 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 1 mismatches
+2026-08-06 15:37:10,380 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 1
+2026-08-06 15:37:10,380 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:38:23,311 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:38:23,312 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 2 mismatches
+2026-08-06 15:38:23,312 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 2
+2026-08-06 15:38:23,312 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:39:38,241 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:39:38,242 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 3 mismatches
+2026-08-06 15:39:38,242 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 3
+2026-08-06 15:39:38,242 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers AGTTGCCTTGAGTCGCTCTC (forward) and GTTCTTGCGCGAGTTCGATC (reverse).
+2026-08-06 15:40:55,858 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 489033951 characters.
+2026-08-06 15:40:55,861 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 4 mismatches
+2026-08-06 15:40:56,547 - INFO - Primer_Testing_module_optimized.py - Testing your primers in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/06-08-2026_15h28min56s_Primer_589.txt:
+
+2026-08-06 15:40:56,547 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:40:58,293 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 16135 characters.
+2026-08-06 15:40:58,293 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:41:13,797 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 16135 characters.
+2026-08-06 15:41:13,797 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:41:29,622 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 16135 characters.
+2026-08-06 15:41:29,622 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:41:45,706 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 16135 characters.
+2026-08-06 15:41:45,707 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:41:54,317 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:41:54,351 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 0 mismatches
+2026-08-06 15:41:54,352 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 0
+2026-08-06 15:41:54,352 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:43:07,818 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:43:07,819 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 1 mismatches
+2026-08-06 15:43:07,819 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 1
+2026-08-06 15:43:07,819 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:44:20,454 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:44:20,455 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 2 mismatches
+2026-08-06 15:44:20,458 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 2
+2026-08-06 15:44:20,458 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:45:34,983 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:45:34,983 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 3 mismatches
+2026-08-06 15:45:34,983 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 3
+2026-08-06 15:45:34,984 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers CTCCATACCGTTCGAGGTCG (forward) and TTCAAGCGGTTTCTTGCTGC (reverse).
+2026-08-06 15:46:50,614 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 452556877 characters.
+2026-08-06 15:46:50,616 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 4 mismatches
+2026-08-06 15:46:51,247 - INFO - Primer_Testing_module_optimized.py - Testing your primers in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/06-08-2026_15h28min56s_Primer_302.txt:
+
+2026-08-06 15:46:51,248 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:46:53,230 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 20042 characters.
+2026-08-06 15:46:53,231 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:47:09,307 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 20042 characters.
+2026-08-06 15:47:09,308 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:47:24,661 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 20042 characters.
+2026-08-06 15:47:24,662 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/target_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:47:40,734 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 20042 characters.
+2026-08-06 15:47:40,735 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:47:49,217 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:47:49,264 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 0 mismatches
+2026-08-06 15:47:49,265 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 0
+2026-08-06 15:47:49,265 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:49:04,028 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:49:04,028 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 1 mismatches
+2026-08-06 15:49:04,028 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 1
+2026-08-06 15:49:04,029 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:50:17,106 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:50:17,106 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 2 mismatches
+2026-08-06 15:50:17,106 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 2
+2026-08-06 15:50:17,107 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:51:30,150 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 0 characters.
+2026-08-06 15:51:30,150 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 3 mismatches
+2026-08-06 15:51:30,151 - WARNING - Primer_Testing_module_optimized.py - Seqkit amplicon did not return any matches for the primers in the neighbours with -m flag at 3
+2026-08-06 15:51:30,151 - INFO - Primer_Testing_module_optimized.py - Running seqkit amplicon on /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/neighbour_concatenated.fasta with primers GGCAACGAGGCTATGCATTG (forward) and TTCTTCCACAGTTCGGTCCG (reverse).
+2026-08-06 15:52:46,536 - INFO - Primer_Testing_module_optimized.py - Seqkit amplicon ran successfully. Output size: 329626966 characters.
+2026-08-06 15:52:46,538 - INFO - Primer_Testing_module_optimized.py - ran seqkit amplicon for 4 mismatches
+2026-08-06 15:52:47,231 - INFO - Primer_Testing_module_optimized.py - Running blastx on the targets...
+2026-08-06 16:19:15,604 - INFO - Primer_Testing_module_optimized.py - Blastx did not return any results. No matches found.
+2026-08-06 16:19:15,605 - INFO - Primer_Testing_module_optimized.py - The amplicon is AGTTGCCTTGAGTCGCTCTCCAAGCAGCGAGTTCATGTGTTTCTGACTCTGCCCATCTTGTTGGATGCGAAGAAAATTGGATGCGGCCCAGTAGGTGGCGGGATTTTCTCCAACTAAATCCTTGTGAGACAGTAGTCCATCGAAGAAATTGACAACATCGGACTTCTCGACGAAAGAGTGCCTAATTACATGATCGAACTCGCGCAAGAAC
+2026-08-06 16:19:15,605 - WARNING - Primer_Testing_module_optimized.py - No reference found, using longest target assembly
+2026-08-06 16:19:16,224 - INFO - Primer_Testing_module_optimized.py - Using longest target assembly: /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target/GCA_040194835.2_ASM4019483v2_genomic.fna
+2026-08-06 16:19:16,224 - INFO - Primer_Testing_module_optimized.py - Running seqkit locate on the following assembly /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target/GCA_040194835.2_ASM4019483v2_genomic.fna with the amplicon.
+2026-08-06 16:19:18,974 - INFO - Primer_Testing_module_optimized.py - Printing bed file for seqkit locate to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/Primer_1141_amplicon_locate_in_GCA_040194835.2_ASM4019483v2_genomic.fna.bed
+2026-08-06 16:19:18,974 - INFO - Primer_Testing_module_optimized.py - Writing results of seqkit locate to bed file...
+2026-08-06 17:00:50,464 - INFO - Primer_Testing_module_optimized.py - Blastx did not return any results. No matches found.
+2026-08-06 17:00:50,465 - INFO - Primer_Testing_module_optimized.py - The amplicon is CTCCATACCGTTCGAGGTCGTGGAACTTGGCAATAGTGAATTAGTAATTTCTCCCAAGCAATTGGTTCTCTCTAACTCAAGCCATGACGCAGGTAGACTTGACGTTATAGAGAGAATGCGCATTGTGATGGCTTGCTGGGAAGCTGCGCGGACCAGTACGTCGCATTTGGCAATCGCCCTTAATCGTCATAGAAGCGCCTACCACAAGGGAAATATCGCCGACTTAATTGACTCGGCGGGGGCAATTCGCCTTCTTACACAAGAGCTTGATGATCCGCTGCGCCACGTAGTAAGAACACTCGGACTTAGTAATCTAGAAGAGATTATGTGGCTAGGGGTCCATTCGACGGATCTCGAAGAAGCACTCAGCATGGGCGAGGAAACTCTCGAGGAGCTGCGGGAAGCAGCAAGAAACCGCTTGAA
+2026-08-06 17:00:50,465 - WARNING - Primer_Testing_module_optimized.py - No reference found, using longest target assembly
+2026-08-06 17:00:51,085 - INFO - Primer_Testing_module_optimized.py - Using longest target assembly: /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target/GCA_040194835.2_ASM4019483v2_genomic.fna
+2026-08-06 17:00:51,086 - INFO - Primer_Testing_module_optimized.py - Running seqkit locate on the following assembly /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target/GCA_040194835.2_ASM4019483v2_genomic.fna with the amplicon.
+2026-08-06 17:00:53,783 - INFO - Primer_Testing_module_optimized.py - Printing bed file for seqkit locate to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/Primer_589_amplicon_locate_in_GCA_040194835.2_ASM4019483v2_genomic.fna.bed
+2026-08-06 17:00:53,784 - INFO - Primer_Testing_module_optimized.py - Writing results of seqkit locate to bed file...
+2026-08-06 17:13:27,872 - INFO - Primer_Testing_module_optimized.py - Blastx did not return any results. No matches found.
+2026-08-06 17:13:27,873 - INFO - Primer_Testing_module_optimized.py - The amplicon is GGCAACGAGGCTATGCATTGCTCAGTGGCAGCACTCGGCATCCATGCCAGATGCGTTCAACAGAGGGCGTTGGCAAGACCAGCCGATTGGGAACGTCCCGGAGCCGGTCTGCGTCGTGTATTACCGTTCCGACTTGAGCCCTAAAAGCGAGGCCTCCGCGCAGGACGAGGCTTCAAACCCTCGATTTTAATTCGAAGGGTTGCCTCAACCTCATCAATAGCTACTTGCATAGCGTCCGCTACGCTTGATGAGGCATACAGCGCCACATCACCTCCGTTGGTAAACACTCTGTAATAGCTACCAACGGGACGAAGCTGCCCGTTTGAGTAAGTTCTCAACTCGACCACCTGAACTCCACTAGCTTGGTCAAAGAAAACCAAACAAGGCACCTCAAACAACTCAGGCTCTTTTGCGAATGATTGGGCTGCCTTCTGGACGCGATCTGCATTATCAACGACGTTGAATCTGAAGGACGCCTCCGCCAGGGCCTCTTCAAGGGATCCGAAGACTTCGCTCGGACCGAACTGTGGAAGAA
+2026-08-06 17:13:27,873 - WARNING - Primer_Testing_module_optimized.py - No reference found, using longest target assembly
+2026-08-06 17:13:28,482 - INFO - Primer_Testing_module_optimized.py - Using longest target assembly: /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target/GCA_040194835.2_ASM4019483v2_genomic.fna
+2026-08-06 17:13:28,482 - INFO - Primer_Testing_module_optimized.py - Running seqkit locate on the following assembly /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target/GCA_040194835.2_ASM4019483v2_genomic.fna with the amplicon.
+2026-08-06 17:13:31,190 - INFO - Primer_Testing_module_optimized.py - Printing bed file for seqkit locate to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/Primer_302_amplicon_locate_in_GCA_040194835.2_ASM4019483v2_genomic.fna.bed
+2026-08-06 17:13:31,191 - INFO - Primer_Testing_module_optimized.py - Writing results of seqkit locate to bed file...
+2026-08-06 17:13:32,671 - ERROR - Primer_Testing_module_optimized.py - Blastx failed: Command '['blastx', '-query', '/data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.TARGETS/06-08-2026_15h28min56s_Target_168.txt', '-remote', '-db', 'nr', '-evalue', '0.00001', '-outfmt', '6']' returned non-zero exit status 255.
+Traceback (most recent call last):
+  File "/data/djs217/DiPPER2/scripts/Primer_Testing_module_optimized.py", line 559, in main
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['blastx', '-query', '/data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.TARGETS/06-08-2026_15h28min56s_Target_168.txt', '-remote', '-db', 'nr', '-evalue', '0.00001', '-outfmt', '6']' returned non-zero exit status 255.
+2026-08-06 17:13:32,674 - WARNING - Primer_Testing_module_optimized.py - Proceeding with seqkit locate instead.
+2026-08-06 17:13:32,674 - INFO - Primer_Testing_module_optimized.py - Blastx did not return any results. No matches found.
+2026-08-06 17:13:32,675 - INFO - Primer_Testing_module_optimized.py - The amplicon is CGATACAAAGGCGACGCTTGTGCATCTCTCCCTTCTGGATTGTGTCGCTATAACGCTTATTCGTCTTTAGGGAGCCATCCTCTCTACCAATGGACTGCACAAACCCGTAATCGACCTCTACCAAGCTCCCTTGGTAGAGGAGCTTCGCAACGCTGGTTCTAGACTTACGGACAGTCTGGTTTAAATACTCGACGGGACTTGCGACATATGGCTCTTTGAGGACAACCTCAAAACTTGTGGGAGTTCCAGGAGCCGCAGGCACAACGCCGACCCGCGCAACAAACCAGTTGTAGGTAGTGCTGCTTGAAAACTTTTTGTTGCAGAAAACCTTGAATCCTGGTGCAAAGCCAGGCAGAAGCGTCTCGGTCACGCCGTCCAGCGTCTCCGACCCCAATAAATTTAGAGTGGTCGACCCGACAGAGTCAGACACTTCTTCGAAATACCGCACAATCAAAACAGTCATAGAAGCTGCTCAGACAACGAGATAGTGGTGGCCAAATCAATAGGATGTGAGGTGGGTGCTGACCCTATTCCCGGCTACA
+2026-08-06 17:13:32,675 - WARNING - Primer_Testing_module_optimized.py - No reference found, using longest target assembly
+2026-08-06 17:13:33,283 - INFO - Primer_Testing_module_optimized.py - Using longest target assembly: /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target/GCA_040194835.2_ASM4019483v2_genomic.fna
+2026-08-06 17:13:33,283 - INFO - Primer_Testing_module_optimized.py - Running seqkit locate on the following assembly /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target/GCA_040194835.2_ASM4019483v2_genomic.fna with the amplicon.
+2026-08-06 17:13:36,001 - INFO - Primer_Testing_module_optimized.py - Printing bed file for seqkit locate to /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/Primer_168_amplicon_locate_in_GCA_040194835.2_ASM4019483v2_genomic.fna.bed
+2026-08-06 17:13:36,002 - INFO - Primer_Testing_module_optimized.py - Writing results of seqkit locate to bed file...
+2026-08-06 17:13:36,003 - INFO - Primer_Testing_module_optimized.py - Moving files with seqkit_amplicon_against in name from /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS into /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.P3.PRIMERS/in_silico_tests...
+2026-08-06 17:13:36,005 - INFO - Primer_Testing_module_optimized.py - Primer_Testing_module.py ran to completion: exit status 0
+2026-08-06 17:13:36,202 - INFO - Primer_Testing_module_optimized.py - Concatenated files deleted.
+2026-08-06 17:13:36,794 - INFO - Summarize_results_module_improved.py - Starting to run the Summarize_results module. Logger is initialized.
+2026-08-06 17:13:36,796 - INFO - Summarize_results_module_improved.py - /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.target has 35 entries and /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce/FUR.neighbour has 153 entries.
+2026-08-06 17:13:36,796 - INFO - Summarize_results_module_improved.py - Retrieving Primers and obtaining amplicon length...
+2026-08-06 17:13:36,796 - INFO - Summarize_results_module_improved.py - Assessing the in silico PCR results and determining Specificity and Sensitivity...
+2026-08-06 17:13:36,796 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-06 17:13:36,797 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-06 17:13:36,797 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-06 17:13:37,574 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066963.1', '2527442', '1818640', '.', '0', '+']
+2026-08-06 17:13:37,698 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFVQ010000002.1', '374657', '84253', '.', '0', '-']
+2026-08-06 17:13:37,793 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWJ010000001.1', '723931', '433527', '.', '0', '+']
+2026-08-06 17:13:37,842 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067000.1', '2656800', '1030683', '.', '0', '+']
+2026-08-06 17:13:37,868 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066922.1', '2147179', '1754092', '.', '0', '+']
+2026-08-06 17:13:37,976 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-06 17:13:38,015 - INFO - Summarize_results_module_improved.py - Retrieving the blastx results of the targets, if entrez direct (eutils) is installed, also check NCBI annotation...
+2026-08-06 17:13:38,016 - INFO - Summarize_results_module_improved.py - running handle_blasts_and_efetch function to find highest scoring blast hits and determine what they are or run seqkit locate to generate bed files. 
+2026-08-06 17:13:38,016 - INFO - Summarize_results_module_improved.py - One or more files for *Target_168.txt_blastx_1e-5.txt are empty. Blastx did not return result
+2026-08-06 17:13:38,016 - INFO - Summarize_results_module_improved.py - Printing results to outfile. The results summary files 'Results.txt' & 'Results.html' is found in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/genomes.
+2026-08-06 17:13:38,016 - INFO - Summarize_results_module_improved.py - Writing results to the results file Results.txt in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce
+2026-08-06 17:13:38,017 - INFO - Summarize_results_module_improved.py - Done!
+ Generating html...
+2026-08-06 17:13:38,023 - INFO - Summarize_results_module_improved.py - Retrieving Primers and obtaining amplicon length...
+2026-08-06 17:13:38,024 - INFO - Summarize_results_module_improved.py - Assessing the in silico PCR results and determining Specificity and Sensitivity...
+2026-08-06 17:13:38,024 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-06 17:13:38,024 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-06 17:13:38,024 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-06 17:13:38,509 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAJFMZ010000005.1', '114599', '113861', '.', '0', '-']
+2026-08-06 17:13:38,518 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXS01000035.1', '641462', '640715', '.', '0', '+']
+2026-08-06 17:13:38,526 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXI01000021.1', '413704', '412966', '.', '0', '+']
+2026-08-06 17:13:38,552 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066925.1', '123515', '15453', '.', '0', '-']
+2026-08-06 17:13:38,561 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINS010000003.1', '59047', '58309', '.', '0', '-']
+2026-08-06 17:13:38,561 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAJFNE010000008.1', '137908', '137161', '.', '0', '-']
+2026-08-06 17:13:38,562 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWZ010000006.1', '174908', '174170', '.', '0', '-']
+2026-08-06 17:13:38,562 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['QVAK01000006.1', '182382', '181644', '.', '0', '-']
+2026-08-06 17:13:38,562 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CM002592.1', '4751589', '3937910', '.', '0', '+']
+2026-08-06 17:13:38,566 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAJFMX010000015.1', '32868', '32130', '.', '0', '+']
+2026-08-06 17:13:38,572 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP017323.1', '4929078', '4103243', '.', '0', '+']
+2026-08-06 17:13:38,594 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142008.2', '4980292', '4157726', '.', '0', '+']
+2026-08-06 17:13:38,597 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWH010000006.1', '62976', '62238', '.', '0', '+']
+2026-08-06 17:13:38,603 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYILG010000001.1', '144657', '143919', '.', '0', '-']
+2026-08-06 17:13:38,603 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIOU010000002.1', '31470', '30732', '.', '0', '+']
+2026-08-06 17:13:38,603 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGWT010000018.1', '72755', '71981', '.', '0', '-']
+2026-08-06 17:13:38,603 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIKP010000015.1', '104075', '103328', '.', '0', '-']
+2026-08-06 17:13:38,616 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIQU010000005.1', '146591', '145844', '.', '0', '-']
+2026-08-06 17:13:38,622 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYINA010000001.1', '148244', '147497', '.', '0', '-']
+2026-08-06 17:13:38,622 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXV01000029.1', '12619', '11881', '.', '0', '-']
+2026-08-06 17:13:38,622 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIWW010000003.1', '143271', '142533', '.', '0', '-']
+2026-08-06 17:13:38,638 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXH01000027.1', '31208', '30470', '.', '0', '+']
+2026-08-06 17:13:38,638 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGXC010000005.1', '181969', '181231', '.', '0', '-']
+2026-08-06 17:13:38,638 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFVQ010000008.1', '184048', '183310', '.', '0', '-']
+2026-08-06 17:13:38,650 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBGOFY010000005.1', '155469', '154722', '.', '0', '-']
+2026-08-06 17:13:38,658 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFUQ010000008.1', '62976', '62238', '.', '0', '+']
+2026-08-06 17:13:38,658 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CM002584.1', '4928512', '4119189', '.', '0', '+']
+2026-08-06 17:13:38,663 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['QUZS01000007.1', '31110', '30372', '.', '0', '+']
+2026-08-06 17:13:38,670 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWI010000006.1', '174863', '174125', '.', '0', '-']
+2026-08-06 17:13:38,678 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['AM920689.1', '4981354', '4157078', '.', '0', '+']
+2026-08-06 17:13:38,695 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIJU010000004.1', '52144', '51406', '.', '0', '-']
+2026-08-06 17:13:38,695 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP017389.1', '4912138', '4086302', '.', '0', '+']
+2026-08-06 17:13:38,696 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGWR010000003.1', '31060', '30322', '.', '0', '+']
+2026-08-06 17:13:38,702 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRWZ01000042.1', '70483', '69736', '.', '0', '+']
+2026-08-06 17:13:38,702 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGWU010000008.1', '93237', '92499', '.', '0', '-']
+2026-08-06 17:13:38,713 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067005.1', '5030725', '4218614', '.', '0', '+']
+2026-08-06 17:13:38,717 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWJ010000008.1', '31112', '30374', '.', '0', '+']
+2026-08-06 17:13:38,730 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXO01000072.1', '142688', '141950', '.', '0', '+']
+2026-08-06 17:13:38,730 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['HG764951.1', '4909711', '4102206', '.', '0', '+']
+2026-08-06 17:13:38,733 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPJ010000008.1', '31071', '30333', '.', '0', '+']
+2026-08-06 17:13:38,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWL010000009.1', '31288', '30550', '.', '0', '+']
+2026-08-06 17:13:38,739 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWG010000010.1', '51414', '50667', '.', '0', '-']
+2026-08-06 17:13:38,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFVD010000011.1', '182125', '181387', '.', '0', '-']
+2026-08-06 17:13:38,750 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRI010000016.1', '12161', '11423', '.', '0', '+']
+2026-08-06 17:13:38,757 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFVP010000007.1', '31106', '30368', '.', '0', '+']
+2026-08-06 17:13:38,761 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRYB01000053.1', '45650', '44903', '.', '0', '-']
+2026-08-06 17:13:38,761 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWC010000009.1', '137908', '137161', '.', '0', '-']
+2026-08-06 17:13:38,761 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXG01000022.1', '168597', '167859', '.', '0', '-']
+2026-08-06 17:13:38,761 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWF010000005.1', '175170', '174432', '.', '0', '-']
+2026-08-06 17:13:38,764 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWK010000007.1', '183912', '183174', '.', '0', '-']
+2026-08-06 17:13:38,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXX01000032.1', '160681', '159943', '.', '0', '+']
+2026-08-06 17:13:38,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFXA010000006.1', '175010', '174272', '.', '0', '-']
+2026-08-06 17:13:38,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRWV01000030.1', '12878', '12131', '.', '0', '+']
+2026-08-06 17:13:38,769 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142005.2', '4972172', '4125836', '.', '0', '+']
+2026-08-06 17:13:38,774 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP017317.1', '4932450', '4086574', '.', '0', '+']
+2026-08-06 17:13:38,782 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066928.1', '824057', '16258', '.', '0', '-']
+2026-08-06 17:13:38,782 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIQW010000003.1', '106027', '105289', '.', '0', '-']
+2026-08-06 17:13:38,782 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYITE010000007.1', '144418', '143680', '.', '0', '-']
+2026-08-06 17:13:38,782 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGWV010000003.1', '69795', '69048', '.', '0', '+']
+2026-08-06 17:13:38,782 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGXO010000008.1', '62976', '62238', '.', '0', '+']
+2026-08-06 17:13:38,788 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXT01000046.1', '641390', '640643', '.', '0', '+']
+2026-08-06 17:13:38,797 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIML010000004.1', '242038', '241291', '.', '0', '+']
+2026-08-06 17:13:38,797 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXQ01000037.1', '10651', '9913', '.', '0', '+']
+2026-08-06 17:13:38,803 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066980.1', '5038313', '4226200', '.', '0', '+']
+2026-08-06 17:13:38,807 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRWY01000039.1', '521880', '521142', '.', '0', '+']
+2026-08-06 17:13:38,826 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFUT010000007.1', '174863', '174125', '.', '0', '-']
+2026-08-06 17:13:38,826 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYISM010000005.1', '31072', '30334', '.', '0', '+']
+2026-08-06 17:13:38,826 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAJFMY010000013.1', '114599', '113861', '.', '0', '-']
+2026-08-06 17:13:38,826 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIMH010000006.1', '6944', '6206', '.', '0', '+']
+2026-08-06 17:13:38,837 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIRD010000005.1', '182624', '181886', '.', '0', '-']
+2026-08-06 17:13:38,845 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGWZ010000007.1', '137914', '137167', '.', '0', '-']
+2026-08-06 17:13:38,852 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYILI010000001.1', '169027', '168262', '.', '0', '-']
+2026-08-06 17:13:38,852 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWB010000008.1', '69754', '69007', '.', '0', '+']
+2026-08-06 17:13:38,860 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['QUZQ01000005.1', '69768', '69021', '.', '0', '+']
+2026-08-06 17:13:38,884 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIWX010000010.1', '12655', '11908', '.', '0', '-']
+2026-08-06 17:13:38,885 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGXJ010000007.1', '232869', '232086', '.', '0', '-']
+2026-08-06 17:13:38,885 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIPO010000002.1', '62427', '61689', '.', '0', '+']
+2026-08-06 17:13:38,885 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-06 17:13:38,891 - INFO - Summarize_results_module_improved.py - Retrieving the blastx results of the targets, if entrez direct (eutils) is installed, also check NCBI annotation...
+2026-08-06 17:13:38,891 - INFO - Summarize_results_module_improved.py - running handle_blasts_and_efetch function to find highest scoring blast hits and determine what they are or run seqkit locate to generate bed files. 
+2026-08-06 17:13:38,891 - INFO - Summarize_results_module_improved.py - One or more files for *Target_1141.txt_blastx_1e-5.txt are empty. Blastx did not return result
+2026-08-06 17:13:38,892 - INFO - Summarize_results_module_improved.py - Printing results to outfile. The results summary files 'Results.txt' & 'Results.html' is found in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/genomes.
+2026-08-06 17:13:38,892 - INFO - Summarize_results_module_improved.py - Writing results to the results file Results.txt in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce
+2026-08-06 17:13:38,892 - INFO - Summarize_results_module_improved.py - Done!
+ Generating html...
+2026-08-06 17:13:38,895 - INFO - Summarize_results_module_improved.py - Retrieving Primers and obtaining amplicon length...
+2026-08-06 17:13:38,895 - INFO - Summarize_results_module_improved.py - Assessing the in silico PCR results and determining Specificity and Sensitivity...
+2026-08-06 17:13:38,895 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-06 17:13:38,896 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-06 17:13:38,896 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-06 17:13:39,192 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXS01000033.1', '262846', '38630', '.', '0', '+']
+2026-08-06 17:13:39,199 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXI01000033.1', '166479', '60131', '.', '0', '-']
+2026-08-06 17:13:39,211 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066963.1', '3282807', '2063011', '.', '0', '-']
+2026-08-06 17:13:39,233 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAJFNI010000001.1', '1368102', '783319', '.', '0', '-']
+2026-08-06 17:13:39,266 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066919.1', '1086847', '881849', '.', '0', '+']
+2026-08-06 17:13:39,291 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGWW010000005.1', '183766', '150704', '.', '0', '+']
+2026-08-06 17:13:39,291 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXH01000013.1', '280319', '35151', '.', '0', '-']
+2026-08-06 17:13:39,291 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXH01000052.1', '147614', '40763', '.', '0', '+']
+2026-08-06 17:13:39,291 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGXC010000012.1', '146593', '39492', '.', '0', '+']
+2026-08-06 17:13:39,310 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAJFNJ020000003.1', '1967681', '288847', '.', '0', '+']
+2026-08-06 17:13:39,310 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAJFNJ020000003.1', '3412194', '2763027', '.', '0', '-']
+2026-08-06 17:13:39,310 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['QUZS01000009.1', '146765', '39664', '.', '0', '+']
+2026-08-06 17:13:39,395 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066928.1', '4152509', '3491808', '.', '0', '-']
+2026-08-06 17:13:39,396 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGWV010000001.1', '212478', '36819', '.', '0', '+']
+2026-08-06 17:13:39,416 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAJFNH010000001.1', '685736', '100664', '.', '0', '-']
+2026-08-06 17:13:39,421 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066969.1', '1528467', '1065292', '.', '0', '-']
+2026-08-06 17:13:39,428 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIMH010000005.1', '166429', '60081', '.', '0', '-']
+2026-08-06 17:13:39,468 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-06 17:13:39,473 - INFO - Summarize_results_module_improved.py - Retrieving the blastx results of the targets, if entrez direct (eutils) is installed, also check NCBI annotation...
+2026-08-06 17:13:39,473 - INFO - Summarize_results_module_improved.py - running handle_blasts_and_efetch function to find highest scoring blast hits and determine what they are or run seqkit locate to generate bed files. 
+2026-08-06 17:13:39,474 - INFO - Summarize_results_module_improved.py - One or more files for *Target_589.txt_blastx_1e-5.txt are empty. Blastx did not return result
+2026-08-06 17:13:39,474 - INFO - Summarize_results_module_improved.py - Printing results to outfile. The results summary files 'Results.txt' & 'Results.html' is found in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/genomes.
+2026-08-06 17:13:39,474 - INFO - Summarize_results_module_improved.py - Writing results to the results file Results.txt in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce
+2026-08-06 17:13:39,474 - INFO - Summarize_results_module_improved.py - Done!
+ Generating html...
+2026-08-06 17:13:39,477 - INFO - Summarize_results_module_improved.py - Retrieving Primers and obtaining amplicon length...
+2026-08-06 17:13:39,477 - INFO - Summarize_results_module_improved.py - Assessing the in silico PCR results and determining Specificity and Sensitivity...
+2026-08-06 17:13:39,477 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-06 17:13:39,478 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-06 17:13:39,478 - INFO - Summarize_results_module_improved.py - Starting the run_tests function and parsing the information of the in silico tests.
+2026-08-06 17:13:39,673 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066949.1', '4977753', '4061902', '.', '0', '-']
+2026-08-06 17:13:39,680 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066955.1', '4960718', '3715786', '.', '0', '-']
+2026-08-06 17:13:39,686 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066997.1', '4894497', '2834388', '.', '0', '-']
+2026-08-06 17:13:39,688 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CM002627.1', '4780421', '2686392', '.', '0', '-']
+2026-08-06 17:13:39,690 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP155933.1', '4866449', '2745267', '.', '0', '-']
+2026-08-06 17:13:39,697 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066933.1', '4954808', '3718403', '.', '0', '-']
+2026-08-06 17:13:39,697 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066925.1', '648035', '73448', '.', '0', '+']
+2026-08-06 17:13:39,700 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066934.1', '4963653', '3717216', '.', '0', '-']
+2026-08-06 17:13:39,707 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP017323.1', '4868791', '3956457', '.', '0', '-']
+2026-08-06 17:13:39,707 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066982.1', '2581881', '78788', '.', '0', '+']
+2026-08-06 17:13:39,710 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066937.1', '4892120', '2308247', '.', '0', '-']
+2026-08-06 17:13:39,718 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142008.2', '4916380', '3684491', '.', '0', '-']
+2026-08-06 17:13:39,720 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CM002673.1', '4749060', '2222695', '.', '0', '-']
+2026-08-06 17:13:39,720 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066930.1', '998498', '74125', '.', '0', '+']
+2026-08-06 17:13:39,724 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066921.1', '4873539', '4331773', '.', '0', '-']
+2026-08-06 17:13:39,727 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066999.1', '4864085', '2358264', '.', '0', '-']
+2026-08-06 17:13:39,731 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066929.1', '4989482', '4078895', '.', '0', '-']
+2026-08-06 17:13:39,738 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP000050.1', '4988338', '2284653', '.', '0', '-']
+2026-08-06 17:13:39,741 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066959.1', '612118', '26910', '.', '0', '+']
+2026-08-06 17:13:39,751 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067002.1', '955067', '35945', '.', '0', '+']
+2026-08-06 17:13:39,754 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066986.1', '4855339', '4314134', '.', '0', '-']
+2026-08-06 17:13:39,756 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['AM920689.1', '4917449', '3682926', '.', '0', '-']
+2026-08-06 17:13:39,763 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYIJU010000001.1', '215597', '115207', '.', '0', '-']
+2026-08-06 17:13:39,764 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP017389.1', '4851851', '3939537', '.', '0', '-']
+2026-08-06 17:13:39,766 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066970.1', '4936693', '3675186', '.', '0', '-']
+2026-08-06 17:13:39,766 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066983.1', '2583352', '78789', '.', '0', '+']
+2026-08-06 17:13:39,771 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP067005.1', '4968066', '4062308', '.', '0', '-']
+2026-08-06 17:13:39,773 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP017308.1', '4879366', '2262079', '.', '0', '-']
+2026-08-06 17:13:39,775 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066972.1', '4868353', '3956912', '.', '0', '-']
+2026-08-06 17:13:39,778 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['HG764951.1', '4852466', '3630742', '.', '0', '-']
+2026-08-06 17:13:39,780 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CM002537.1', '4634428', '3636813', '.', '0', '-']
+2026-08-06 17:13:39,782 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066953.1', '4921028', '2280965', '.', '0', '-']
+2026-08-06 17:13:39,784 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066939.1', '2155290', '170265', '.', '0', '+']
+2026-08-06 17:13:39,789 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JBEFWC010000001.1', '646773', '220122', '.', '0', '+']
+2026-08-06 17:13:39,793 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066981.1', '4852720', '2347955', '.', '0', '-']
+2026-08-06 17:13:39,793 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['RRXX01000015.1', '268894', '168504', '.', '0', '+']
+2026-08-06 17:13:39,794 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142005.2', '4908749', '4347219', '.', '0', '-']
+2026-08-06 17:13:39,796 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP017317.1', '4872163', '3939794', '.', '0', '-']
+2026-08-06 17:13:39,796 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066922.1', '679775', '78990', '.', '0', '+']
+2026-08-06 17:13:39,798 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066928.1', '601229', '75892', '.', '0', '+']
+2026-08-06 17:13:39,800 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066985.1', '2581869', '78733', '.', '0', '+']
+2026-08-06 17:13:39,803 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066931.1', '5055660', '4546492', '.', '0', '-']
+2026-08-06 17:13:39,807 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066980.1', '4975654', '4069894', '.', '0', '-']
+2026-08-06 17:13:39,808 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142009.1', '4960635', '3724293', '.', '0', '-']
+2026-08-06 17:13:39,809 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066969.1', '717012', '150520', '.', '0', '+']
+2026-08-06 17:13:39,812 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066932.1', '4826323', '4284564', '.', '0', '-']
+2026-08-06 17:13:39,814 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066945.1', '4849571', '2334540', '.', '0', '-']
+2026-08-06 17:13:39,815 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066936.1', '4960945', '3724540', '.', '0', '-']
+2026-08-06 17:13:39,817 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066947.1', '4979087', '4063236', '.', '0', '-']
+2026-08-06 17:13:39,819 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066975.1', '4868320', '3956879', '.', '0', '-']
+2026-08-06 17:13:39,819 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGWZ010000004.1', '163566', '63271', '.', '0', '+']
+2026-08-06 17:13:39,822 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYILI010000005.1', '215237', '115557', '.', '0', '-']
+2026-08-06 17:13:39,823 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066948.1', '4979094', '4063244', '.', '0', '-']
+2026-08-06 17:13:39,823 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['QUZQ01000004.1', '163616', '63321', '.', '0', '+']
+2026-08-06 17:13:39,825 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CP142007.2', '5058367', '2425987', '.', '0', '-']
+2026-08-06 17:13:39,828 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['NZ_CP066966.1', '4861792', '2310760', '.', '0', '-']
+2026-08-06 17:13:39,832 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['HG764942.1', '4748609', '2240362', '.', '0', '-']
+2026-08-06 17:13:39,834 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['CM002632.1', '4858923', '3635463', '.', '0', '-']
+2026-08-06 17:13:39,834 - WARNING - Summarize_results_module_improved.py - Skipping line with insufficient columns: ['JAYGXJ010000002.1', '456008', '354725', '.', '0', '+']
+2026-08-06 17:13:39,834 - INFO - Summarize_results_module_improved.py - End of run_tests function. Returning dictionary.
+2026-08-06 17:13:39,834 - INFO - Summarize_results_module_improved.py - Retrieving the blastx results of the targets, if entrez direct (eutils) is installed, also check NCBI annotation...
+2026-08-06 17:13:39,834 - INFO - Summarize_results_module_improved.py - running handle_blasts_and_efetch function to find highest scoring blast hits and determine what they are or run seqkit locate to generate bed files. 
+2026-08-06 17:13:39,834 - INFO - Summarize_results_module_improved.py - One or more files for *Target_302.txt_blastx_1e-5.txt are empty. Blastx did not return result
+2026-08-06 17:13:39,835 - INFO - Summarize_results_module_improved.py - Printing results to outfile. The results summary files 'Results.txt' & 'Results.html' is found in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/genomes.
+2026-08-06 17:13:39,835 - INFO - Summarize_results_module_improved.py - Writing results to the results file Results.txt in /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce
+2026-08-06 17:13:39,835 - INFO - Summarize_results_module_improved.py - Done!
+ Generating html...

@@ -1,0 +1,18 @@
+### Set up the FUR path
+export PATH="$PATH:$(pwd)/fur/bin"
+
+### Filenames of target lists: xcc-like-xce.txt  xci-like-xce.txt  xci-whri8527.txt
+
+### Core Xci clade
+/data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/genomes -f /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci -q n -l /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/xci-whri8527.txt
+
+### Xci-like "Xce" clade
+/data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/genomes -f /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xci-like-xce -q n -l /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/xci-like-xce.txt
+
+### Xcc-like "Xce" clade
+/data/djs217/DiPPER2/scripts/DiPPER2_wrapper.sh -d /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/genomes -f /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.xcc-like-xce -q n -l /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/xcc-like-xce.txt
+
+
+
+
+
