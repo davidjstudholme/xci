@@ -1,0 +1,10 @@
+2026-08-07 22:02:57,941 - INFO - FUR_module_optimized.py - The parameters are:
+ for the FUR parameter  
+ for the outfile prefix: 07-08-2026_22h02min57s_
+2026-08-07 22:02:57,942 - INFO - FUR_module_optimized.py - Making FUR DB.
+2026-08-07 22:04:46,114 - INFO - FUR_module_optimized.py - Running FUR.
+2026-08-07 22:04:47,233 - ERROR - FUR_module_optimized.py - Fur could not find unique regions or did not run successfully. /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.whri10268-clade/07-08-2026_22h02min57s__FUR.db.out.txt is empty or does not exist.
+2026-08-07 22:04:50,037 - INFO - Primer3_module_optimized.py - Starting the Primer3 module...
+2026-08-07 22:04:50,038 - INFO - Primer3_module_optimized.py - Convert the FUR output to Primer3 compatible output using fur2primer3 functions...
+2026-08-07 22:04:50,038 - ERROR - Primer3_module_optimized.py - /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.whri10268-clade/07-08-2026_22h02min57s__FUR.db.out.primers.txt is empty.
+2026-08-07 22:04:50,331 - ERROR - Primer_Testing_module_optimized.py - The folder /data/djs217/PROJECTS/48_Xci/xci/06_dipper2/out.whri10268-clade/FUR.P3.PRIMERS does not exist
