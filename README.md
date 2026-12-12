@@ -2,6 +2,8 @@
 
 Historical comparative genome records centred on XCI, with a broad *X. campestris* context. The historical directory label is not an independently verified pathovar assignment.
 
+Wallflower isolates appear in two parts of the historical Harvest tree. The [wallflower comparison and tree audit](docs/collection_context.md) traces those labels to the archive and explains why 188 tips cannot be counted as 188 independent isolates.
+
 ## Project scope
 
 | Resource | Count |
